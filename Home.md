@@ -15,4 +15,4 @@ See new features and correction in the manual above.
 * [Enhancement of personal authorities OPAC view](https://github.com/osulib/aleph-obalkyknih.cz/wiki/obalkyknih.cz-Authorities---enhancement-of-personal-records)
 
 ### Annotations in OPAC document full view
-*  coming soon
+*  [Enhance document view with annotations (description)](https://github.com/osulib/aleph-obalkyknih.cz/wiki/Annotations-in-OPAC-document-full-view)
