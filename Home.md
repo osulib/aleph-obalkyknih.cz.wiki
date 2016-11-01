@@ -11,5 +11,8 @@ See new features and correction in the manual above.
 ### Version 1.0
 * [Pack of scripts, images etc.](http://aleph.osu.cz/obalky_dir/obalky_knih_30_aleph_balicek_20150923.tar.gz)
 
-### Others
-* **Annotations in OPAC full view** - coming soon
+### National Authorities of the CR 
+* [Enhancement of personal authorities OPAC view](https://github.com/osulib/aleph-obalkyknih.cz/wiki/obalkyknih.cz-Authorities---enhancement-of-personal-records)
+
+### Annotations in OPAC document full view
+*  coming soon
