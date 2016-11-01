@@ -68,8 +68,9 @@ Někde na konci body sekce vložte násl. řádky načítající externí skript
 
 **Working example**
 [http://aleph.osu.cz/F/?func=accref&acc_sequence=000090085](http://aleph.osu.cz/F/?func=accref&acc_sequence=000090085)
+
 Příklad odpovědi API obalkyknih.cz – autorita osoby
-    curl 'http://cache.obalkyknih.cz/api/auth/meta?auth_id=jk01083016&pretty=1'
+     curl 'http://cache.obalkyknih.cz/api/auth/meta?auth_id=jk01083016&pretty=1'
 (musí být voláno z IP registrované na obalkyknih.cz)
 
     [
