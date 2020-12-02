@@ -16,3 +16,6 @@ See new features and correction in the manual above.
 
 ### Annotations in OPAC document full view
 *  [Enhance document view with annotations (description)](https://github.com/osulib/aleph-obalkyknih.cz/wiki/Annotations-in-OPAC-document-full-view)
+
+### Digital objects in Czech Digital Libraries
+*  [Show links to digital objects both in full and short result view (description)](https://github.com/osulib/aleph-obalkyknih.cz/wiki/Digit%C3%A1ln%C3%AD-objekty-z-dig.-knihoven-Kramerius)
