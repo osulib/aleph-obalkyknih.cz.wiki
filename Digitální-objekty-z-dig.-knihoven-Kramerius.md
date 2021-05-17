@@ -24,14 +24,23 @@ a] do _tab_expand_ přidat řádky:
 
 b] tento odkazovaný fix _./import/web_brief_ean2isbn.fix_ má podobu:
 `!-!!!!!-!!-!-!!!-!!!-!!!!!-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+
 `1 020## ##                 STOP-SCRIPT                    $$a = $$a`
+
 `1 0243# ##                 COPY-FIELD                     020  ,L`
+
 `1 020## ##                 STOP-SCRIPT                    $$a = $$a`
+
 `1 022## ##                 COPY-FIELD                     020  ,L`
+
 `1 020## ##                 STOP-SCRIPT                    $$a = $$a`
+
 `1 015## ##                 COPY-FIELD                     020  ,L`
+
 `1 020## ##                 STOP-SCRIPT                    $$a = $$a`
+
 `1 035## ##                 COPY-FIELD                     020  ,L`
+
 
 c] nastavení _web_tab_short.cze (.eng)_ pro placeholder $0600  (a výše zmíněnou expanzi expand_doc_bib_isxn )
 `4 L Obálka                            00 00 0100 S              ## ISB`
