@@ -15,7 +15,7 @@ See new features and correction in the manual above.
 Structure of functions rewritten, no functional changes.
 
 ### Version 1.3
-Added viewing of digital versions from Czech digital libraries Kramerius (published in API). Both for full OPAC view, as well as for short view (table of results). See PDF manual (https://github.com/matyasbajger/aleph-obalkyknih.cz/blob/manual/obalky_knih_30_aleph.pdf), chapter 2 "OPAC short view".
+Added viewing of digital versions from Czech digital libraries Kramerius (published in API). Both for full OPAC view, as well as for short view (table of results). See description (https://github.com/osulib/aleph-obalkyknih.cz/wiki/Digit%C3%A1ln%C3%AD-objekty-z-dig.-knihoven-Kramerius)
 
 ### National Authorities of the CR 
 * [Enhancement of personal authorities OPAC view](https://github.com/osulib/aleph-obalkyknih.cz/wiki/obalkyknih.cz-Authorities---enhancement-of-personal-records)
