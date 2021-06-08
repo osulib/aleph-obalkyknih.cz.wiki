@@ -14,7 +14,12 @@ Informace o dostupné dig. kopii je zásadní, proto přidána i do stručného 
 
  Zde zpřístupněný soubor [short_tail](https://github.com/osulib/aleph-obalkyknih.cz/blob/master/short-tail) obsahuje pouze toto doplnění. Lze vložit na libovolné míto v souboru.
 
-Dále je nutno v `short-a-body` nastavit element, kde se odkazy zobrazí (např. v sloupci jednotek do příslušné buňky tabulky přidat): `<span id="obalka-$0600"></span>`
+Dále je nutno v `short-a-body` nastavit element, kde se zobrazí obálka
+`<span id="obalka-$0600"></span>`
+a dále místo kde se přidají linky na digitální obsahy  (např. v sloupci jednotek do příslušné buňky tabulky přidat): 
+`<span id="digObj-$0600"></span>`
+
+
 V tomto případě placheolder $0600 obsahuje ISBN apod., jinak zmeňte dle `www_tab_short.cze|eng` ( (číslo_řádku_v_tomto_souboru + 2) * 100 )
 
 Jelikož řada dig. přístupných děl je starších a nemá ISBN, je vhodné do tohoto placeholdru (zde $0600) dostat i číslo České národní bibliografie (Marc pole 015), jine standardní číslo (pole 035) nebo EAN (pole 024 3, zejm. pro zvukové dokumenty). Postup:
